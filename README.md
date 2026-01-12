@@ -1,16 +1,41 @@
-## Hi there 👋
+##Hello There
 
-<!--
-**Shogaro/Shogaro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[🇫🇷 Français](#-français) | [🇬🇧 English](#-english)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🇫🇷 Français
+
+Salut ! Je suis [Ton Nom]
+
+🎓 Étudiant en informatique
+💻 Développeur passionné
+🚀 En apprentissage de Python, Java et JavaScript
+
+### 🔭 Projets actuels
+- API REST avec Flask
+- Application Java de gestion
+- Site web personnel
+
+### 📫 Contact
+- Email : ton.email@example.com
+- LinkedIn : [profil](lien)
+
+---
+
+## 🇬🇧 English
+
+Hey! I'm [Your Name]
+
+🎓 Computer Science student
+💻 Passionate developer
+🚀 Learning Python, Java, and JavaScript
+
+### 🔭 Current projects
+- REST API with Flask
+- Java management application
+- Personal website
+
+### 📫 Contact
+- Email: your.email@example.com
+- LinkedIn: [profile](link)
