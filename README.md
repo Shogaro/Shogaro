@@ -1,5 +1,5 @@
-##Hello There
-
+## Hello There
+<!--
 [🇫🇷 Français](#-français) | [🇬🇧 English](#-english)
 
 ---
@@ -39,3 +39,5 @@ Hey! I'm [Your Name]
 ### 📫 Contact
 - Email: your.email@example.com
 - LinkedIn: [profile](link)
+-->
+
